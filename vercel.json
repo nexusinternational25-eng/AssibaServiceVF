@@ -27,6 +27,11 @@
       "source": "/vercel.json",
       "destination": "/",
       "permanent": false
+    },
+    {
+      "source": "/assurance.html",
+      "destination": "/",
+      "permanent": false
     }
   ],
   "rewrites": [
