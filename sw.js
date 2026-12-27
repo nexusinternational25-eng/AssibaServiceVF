@@ -1,5 +1,5 @@
 // AssibaService PWA Service Worker - Mode Offline Avancé
-const CACHE_NAME = 'assibaservice-v1.6.1';
+const CACHE_NAME = 'assibaservice-v1.6.2';
 const OFFLINE_URL = '/offline.html';
 
 // Ressources essentielles à mettre en cache
